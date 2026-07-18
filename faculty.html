@@ -1,0 +1,63 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faculty | Department of Data Science</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles/common.css">
+  <link rel="stylesheet" href="styles/faculty.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">
+        <img src="images/uni-logo.jpeg" alt="University Logo" class="logo1" style="width: 40px; height: 40px; border-radius: 50%; object-fit: cover;">
+        <img src="images/logo.jpg" alt="Department Logo" class="logo" style="width: 40px; height: 40px; border-radius: 50%; object-fit: cover;">
+        <span class="title" style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.1rem; font-weight: 800; color: var(--text); margin-left: 8px;">Department of Data Science</span>
+      </a>
+      <div class="navbar-collapse d-flex justify-content-end">
+        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3 align-items-lg-center">
+                    <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+                      <li class="nav-item">
+              <a class="nav-link" href="courses.html">Courses</a>
+            </li>
+                      <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="faculty.html">Faculty</a>
+            </li>
+                      <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+                      <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+              <a class="nav-link button secondary" href="login.html" style="padding: 8px 20px !important;">Login</a>
+            </li>
+                      <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+              <a class="nav-link button primary" href="register.html" style="padding: 8px 20px !important; color: white !important;">Register</a>
+            </li>
+                                  </ul>
+      </div>
+    </div>
+  </nav>
+  <main class="page-content">
+    <section class="section-heading">
+      <span>Meet Our Faculty</span>
+      <h2>Meet the lecturers guiding your learning journey.</h2>
+      <p class="section-intro">Our teaching staff combines rich academic theory with practical data expertise to prepare students for real-world computing challenges.</p>
+    </section>
+    <div class="faculty-grid" id="faculty-grid">
+      <!-- Faculty members will be loaded here by JavaScript -->
+    </div>
+  </main>
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module" src="js/lecturers.js"></script>
+  <script>
+    // Load and display faculty when page loads
+    document.addEventListener('DOMContentLoaded', function() {
+      displayFaculty('faculty-grid');
+    });
+  </script>
+</body>
+</html>

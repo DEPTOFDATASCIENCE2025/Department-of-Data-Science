@@ -1,0 +1,114 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile | Department of Data Science</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../styles/common.css">
+  <link rel="stylesheet" href="../styles/student-info/profile.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="../index.html">
+        <img src="../images/uni-logo.jpeg" alt="University Logo" class="logo1" style="width: 40px; height: 40px; border-radius: 50%; object-fit: cover;">
+        <img src="../images/logo.jpg" alt="Department Logo" class="logo" style="width: 40px; height: 40px; border-radius: 50%; object-fit: cover;">
+        <span class="title" style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.1rem; font-weight: 800; color: var(--text); margin-left: 8px;">Department of Data Science</span>
+      </a>
+      <div class="navbar-collapse d-flex justify-content-end">
+        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3 align-items-lg-center">
+                    <li class="nav-item">
+              <a class="nav-link" href="dashboard.html">Dashboard</a>
+            </li>
+                      <li class="nav-item">
+              <a class="nav-link" href="courses.html">Courses</a>
+            </li>
+                      <li class="nav-item">
+              <a class="nav-link" href="results.html">Results</a>
+            </li>
+                      <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="profile.html">Profile</a>
+            </li>
+                      <li class="nav-item">
+              <a class="nav-link" href="announcements.html">Announcements</a>
+            </li>
+                      <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+              <a class="nav-link button secondary" href="logout.html" style="padding: 8px 20px !important;">Logout</a>
+            </li>
+                                  </ul>
+      </div>
+    </div>
+  </nav>
+  <main class="page-content">
+    <section class="form-panel profile-panel">
+      <div class="panel-heading">
+        <h1>My Profile</h1>
+        <p>Keep your student information accurate and up to date.</p>
+      </div>
+      <form class="registration-form profile-form">
+        <div class="profile-photo-section">
+          <div class="profile-photo-container">
+            <img id="profile-photo-preview" src="https://via.placeholder.com/200?text=Upload+Photo" alt="Profile Photo" class="profile-photo">
+            <label for="profile-photo-input" class="photo-upload-label">
+              <span class="upload-icon"></span>
+            </label>
+            <input type="file" id="profile-photo-input" accept="image/*" style="display: none;">
+          </div>
+          <div class="photo-actions">
+            <button type="button" id="delete-photo-btn" class="button secondary">Delete Photo</button>
+          </div>
+          <p class="photo-help-text">Click the camera icon to upload your photo</p>
+        </div>
+        <div class="form-grid">
+          <label>
+            Full Name
+            <input type="text" id="fullName" name="fullName" placeholder="Enter your Full Name">
+          </label>
+          <label>
+            Student ID
+            <input type="text" id="studentID" name="studentID" placeholder="Reg No">
+          </label>
+          <label>
+            Email Address
+            <input type="email" id="email" name="email" placeholder="name@gmail.com">
+          </label>
+          <label>
+            Phone Number
+            <input type="tel" id="phone" name="phone" placeholder="Enter Your Phone Number">
+          </label>
+          <label>
+            Department
+            <input type="text" id="department" name="department" placeholder="Enter your department">
+          </label>
+          <label>
+            Faculty
+            <input type="text" id="faculty" name="faculty" placeholder="Enter your faculty">
+          </label>
+          <label>
+            Programme Type
+            <input type="text" id="programmeType" name="programmeType" placeholder="e.g., Full-Time, Part-Time">
+          </label>
+          <label>
+            Level
+            <input type="text" id="level" name="level" placeholder="Enter your level">
+          </label>
+          <label>
+            Current Semester
+            <input type="text" id="semester" name="semester" placeholder="e.g., Fall 2024">
+          </label>
+          <label class="full-width">
+            Address
+            <textarea id="address" name="address" rows="4" placeholder="Enter your address"></textarea>
+          </label>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="button primary">Save Changes</button>
+        </div>
+      </form>
+    </section>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module" src="../js/profile.js"></script>
+</body>
+</html>

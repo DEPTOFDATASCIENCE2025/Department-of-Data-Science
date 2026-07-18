@@ -1,0 +1,42 @@
+/* Register Page Styles */
+
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.register-panel {
+  width: 100%;
+  max-width: 600px;
+}
+
+.register-panel .form-panel {
+  border-radius: 28px;
+}
+
+.form-grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 640px) {
+  .register-container {
+    padding: 16px;
+  }
+
+  .register-panel .panel-heading {
+    padding: 32px 24px 0;
+  }
+
+  .register-panel .registration-form {
+    padding: 24px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}

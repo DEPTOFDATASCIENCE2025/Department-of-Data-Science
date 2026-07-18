@@ -1,0 +1,15 @@
+@import "common.css";
+
+/* Login Page Unique Styles */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 200px);
+  padding: 24px;
+}
+
+.login-panel {
+  width: 100%;
+  max-width: 480px;
+}

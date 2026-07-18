@@ -1,0 +1,117 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | Department of Data Science</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../styles/common.css">
+  <link rel="stylesheet" href="../styles/admin/dashboard.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="../index.html">
+        <img src="../images/uni-logo.jpeg" alt="University Logo" class="logo1" style="width: 40px; height: 40px; border-radius: 50%; object-fit: cover;">
+        <img src="../images/logo.jpg" alt="Department Logo" class="logo" style="width: 40px; height: 40px; border-radius: 50%; object-fit: cover;">
+        <span class="title" style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.1rem; font-weight: 800; color: var(--text); margin-left: 8px;">Department of Data Science</span>
+      </a>
+      <div class="navbar-collapse d-flex justify-content-end">
+        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3 align-items-lg-center">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="dashboard.html">Dashboard</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="courses.html">Courses</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="lecturers.html">Lecturers</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="students.html">Students</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="result.html">Results</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="announcement.html">Announcements</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="messages.html" title="Message Inbox" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 999px; background: var(--primary-light); color: var(--primary); border: 1px solid rgba(5, 150, 105, 0.1);">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </a>
+          </li>
+          <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+            <a class="nav-link button secondary" href="#" data-admin-logout style="padding: 8px 20px !important;">Logout</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <main class="page-content">
+    <!-- Overview removed per request -->
+    <section style="margin-top: 48px;">
+      <div class="section-heading" style="margin-bottom: 16px;">
+        <h2>Quick Actions</h2>
+      </div>
+      <div class="quick-actions-list">
+        <a href="courses.html" class="quick-action-btn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--primary);"><path d="M4 19.5A2.5 2.5 0 0 1 6.17 17H20a2 2 0 0 1 2 2v2H6.17a2.5 2.5 0 0 1-2.17-2.5z"></path><path d="M4 4.5A2.5 2.5 0 0 1 6.17 2H20v15H6.17A2.5 2.5 0 0 1 4 14.5z"></path></svg>
+          <span>Manage Courses</span>
+        </a>
+        <a href="students.html" class="quick-action-btn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--primary);"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+          <span>Manage Students</span>
+        </a>
+        <a href="lecturers.html" class="quick-action-btn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--primary);"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+          <span>Manage Lecturers</span>
+        </a>
+        <a href="result.html" class="quick-action-btn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--primary);"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+          <span>View Results</span>
+        </a>
+        <a href="messages.html" class="quick-action-btn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--primary);"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          <span>Message Inbox</span>
+        </a>
+      </div>
+    </section>
+    <section style="margin-top: 48px;">
+      <div class="section-heading">
+        <h2>Contact Details</h2>
+        <p>Update the public contact information shown on the contact page.</p>
+      </div>
+      <div class="dashboard-card" style="margin-bottom: 24px;">
+        <form id="contact-details-form" class="registration-form" novalidate>
+          <div class="form-grid">
+            <label class="full-width">
+              Email
+              <input id="contact-email-input" name="email" type="email" required>
+            </label>
+            <label class="full-width">
+              Phone
+              <input id="contact-phone-input" name="phone" type="text" required>
+            </label>
+            <label class="full-width">
+              Campus Office
+              <input id="contact-campus-input" name="campusOffice" type="text" required>
+            </label>
+            <label class="full-width">
+              Office Hours
+              <input id="contact-hours-input" name="officeHours" type="text" required>
+            </label>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="button primary">Save Contact Details</button>
+          </div>
+          <div id="contact-status" class="form-message" style="margin-top: 12px;"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module" src="../js/admin.js"></script>
+  <script type="module" src="../js/contact.js"></script>
+</body>
+</html>

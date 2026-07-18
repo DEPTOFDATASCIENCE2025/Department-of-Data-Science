@@ -1,0 +1,33 @@
+/* Faculty Page Styles */
+
+.faculty-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.faculty-card {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.faculty-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 24px 48px rgba(31, 37, 51, 0.12);
+}
+
+.faculty-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 16px;
+  margin-bottom: 16px;
+}
+
+@media (max-width: 980px) {
+  .faculty-grid {
+    grid-template-columns: 1fr;
+  }
+}

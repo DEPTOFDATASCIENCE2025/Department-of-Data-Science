@@ -1,0 +1,17 @@
+/* About Page Styles */
+
+.about-section {
+  margin: 48px 0;
+}
+
+.about-content {
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+.about-highlight {
+  background: linear-gradient(135deg, rgba(29, 122, 29, 0.08), rgba(251, 108, 108, 0.08));
+  padding: 32px;
+  border-radius: 24px;
+  margin: 24px 0;
+}

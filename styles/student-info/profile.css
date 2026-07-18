@@ -1,0 +1,214 @@
+/* Student Profile Styles */
+
+.profile-panel {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.profile-form {
+  padding: 32px 40px 40px;
+}
+
+.profile-photo-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 40px;
+  padding: 28px;
+  background: linear-gradient(135deg, rgba(29, 122, 29, 0.05), rgba(29, 122, 29, 0.02));
+  border-radius: 16px;
+  border: 2px dashed var(--primary);
+}
+
+.profile-photo-container {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.profile-photo {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid var(--primary);
+  box-shadow: 0 8px 24px rgba(29, 122, 29, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.profile-photo:hover {
+  transform: scale(1.05);
+}
+
+.photo-upload-label {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  width: 48px;
+  height: 48px;
+  background: var(--primary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 1.5rem;
+  box-shadow: 0 4px 12px rgba(29, 122, 29, 0.3);
+  transition: all 0.2s ease;
+  border: 3px solid white;
+}
+
+.photo-upload-label:hover {
+  background: var(--primary-dark);
+  transform: scale(1.1);
+}
+
+.photo-help-text {
+  color: var(--muted);
+  font-size: 0.95rem;
+  text-align: center;
+  margin: 0;
+}
+
+@media (max-width: 640px) {
+  .profile-form {
+    padding: 24px;
+  }
+
+  .profile-photo {
+    width: 150px;
+    height: 150px;
+  }
+
+  .photo-upload-label {
+    width: 40px;
+    height: 40px;
+    font-size: 1.2rem;
+  }
+}
+
+.profile-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  margin-bottom: 32px;
+}
+
+.profile-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 28px;
+}
+
+.profile-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.profile-avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 3rem;
+  margin: 0 auto 16px;
+}
+
+.profile-header h1 {
+  margin: 0 0 8px;
+  color: var(--text);
+}
+
+.profile-header p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.profile-summary {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 16px;
+}
+
+.profile-summary li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 20px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #f8faff;
+}
+
+.profile-summary li strong {
+  color: var(--text);
+}
+
+.profile-summary li span {
+  color: var(--muted);
+}
+
+.edit-profile-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 16px;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s ease;
+}
+
+.edit-profile-btn:hover {
+  background: var(--primary-dark);
+}
+
+@media (max-width: 980px) {
+  .profile-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Select dropdown styling */
+.profile-form select {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: white;
+  color: var(--text);
+  font-size: 1rem;
+  font-family: inherit;
+  cursor: pointer;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23333' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+  padding-right: 40px;
+}
+
+.profile-form select:hover {
+  border-color: var(--primary);
+}
+
+.profile-form select:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(29, 122, 29, 0.1);
+}
+
+.profile-form select option {
+  padding: 8px;
+  color: var(--text);
+  background: white;
+}

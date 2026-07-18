@@ -1,0 +1,32 @@
+/* Contact Page Styles */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.9fr) minmax(320px, 1.1fr);
+  gap: 24px;
+  align-items: start;
+  margin: 0 auto 30px;
+  max-width: 980px;
+}
+
+.contact-card {
+  text-align: left;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.contact-card h3 {
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.form-panel {
+  margin: 0 auto;
+  width: 100%;
+}
+
+@media (max-width: 900px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}

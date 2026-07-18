@@ -1,0 +1,26 @@
+@import "../common.css";
+
+/* Student Registration Page Unique Styles */
+.registration-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 200px);
+  padding: 24px;
+}
+
+.registration-panel {
+  width: 100%;
+  max-width: 680px;
+}
+
+.registration-note {
+  background: var(--primary-light);
+  border: 1px solid rgba(5, 150, 105, 0.1);
+  padding: 16px;
+  border-radius: var(--radius-md);
+  margin-bottom: 24px;
+  color: var(--primary-dark);
+  font-size: 0.9rem;
+  font-weight: 500;
+}

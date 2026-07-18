@@ -1,0 +1,62 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Global Safety Net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Helper functions
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return isSignedIn() && (
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid)) ||
+        request.auth.token.email == 'departmentofdatascience459@gmail.com'
+      );
+    }
+
+    // Admins Collection
+    match /admins/{adminId} {
+      allow read: if isSignedIn();
+      allow write: if isSignedIn() && (
+        request.auth.uid == adminId || 
+        request.auth.token.email == 'departmentofdatascience459@gmail.com' || 
+        isAdmin()
+      );
+    }
+
+    // Students Collection
+    match /students/{studentId} {
+      allow read, write: if isSignedIn() && (request.auth.uid == studentId || isAdmin());
+      allow list: if isSignedIn();
+    }
+
+    // Lecturers Collection
+    match /lecturers/{lecturerId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Announcements Collection
+    match /announcements/{announcementId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Courses Collection
+    match /courses/{courseId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Results Collection
+    match /results/{resultId} {
+      allow read, list: if isSignedIn();
+      allow write: if isAdmin();
+    }
+  }
+}
